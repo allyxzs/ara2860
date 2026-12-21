@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local notes and exports (local-first data stays on the device)
+notes/
+exports/
+*.local.md
+
+# Node (tests run with plain node, no dependencies)
+node_modules/
+npm-debug.log*
